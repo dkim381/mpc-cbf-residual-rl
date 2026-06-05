@@ -1,0 +1,4 @@
+residual_scale: 0.2
+total_timesteps: 100000
+learning_rate: 0.0003
+batch_size: 256

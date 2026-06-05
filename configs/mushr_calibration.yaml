@@ -1,0 +1,19 @@
+mujoco:
+  frame_skip: 5
+  car_name: buddy
+
+vehicle:
+  nominal_wheelbase: 0.2965
+
+experiment:
+  duration: 4.0
+  warmup: 1.5
+  initial_pose: [0.0, 0.0, 0.0]
+
+speed_sweep:
+  steering_command: 0.0
+  speed_commands: [0.0, 0.3, 0.5, 0.8, 1.0, 1.5, 2.0]
+
+steering_sweep:
+  speed_command: 1.0
+  steering_commands: [-0.38, -0.25, -0.10, 0.0, 0.10, 0.25, 0.38]

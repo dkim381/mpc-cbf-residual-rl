@@ -1,0 +1,24 @@
+cbf:
+  dt: 0.05
+  gamma: 0.25
+  robot_radius: 0.25
+  safety_margin: 0.20
+  slack_penalty: 10000.0
+  slack_linear_penalty: 10.0
+  v_weight: 1.0
+  omega_weight: 0.2
+  v_min: 0.0
+  v_max: 2.0
+  omega_min: -1.2
+  omega_max: 1.2
+  emergency_stop_on_failure: true
+  active_tolerance: 0.0001
+
+obstacles:
+  - name: lane_static_block
+    enabled: true
+    x: 8.0
+    y: 0.0
+    radius: 0.35
+    safety_margin: 0.20
+    cbf_margin: 0.45

@@ -1,0 +1,32 @@
+residual_scale: 0.2
+residual_action_scale: [1.0, 1.2]
+observe_only_visible_obstacles: false
+terminate_on_collision: true
+stop_speed_threshold: 0.05
+
+randomization:
+  enabled: true
+  obstacles:
+    enabled: true
+    mode: t_cross_conditioned
+    t_cross_range: [8.5, 11.5]
+    x_offset_range: [-0.05, 0.05]
+    y_offset_range: [-0.02, 0.02]
+    velocity_x_range: [0.0, 0.0]
+    velocity_y_range: [-0.30, -0.18]
+  disturbance:
+    enabled: true
+    friction_scale_range: [0.70, 1.00]
+    obs_noise_std_range: [0.0, 0.02]
+    action_noise_std_range: [0.0, 0.02]
+
+reward:
+  tracking_error: 2.0
+  yaw_error: 0.3
+  control_effort: 0.02
+  residual_action: 0.10
+  cbf_active: 0.5
+  cbf_intervention: 0.5
+  safety_violation: 10.0
+  collision: 50.0
+  stop: 0.2

@@ -1,0 +1,3 @@
+outputs:
+  log_path: results/logs/mpc_circle_tracking.csv
+  plot_path: results/plots/mpc_circle_tracking.png

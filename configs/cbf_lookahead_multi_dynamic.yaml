@@ -1,0 +1,41 @@
+filter_type: lookahead
+
+cbf:
+  dt: 0.05
+  lookahead_distance: 0.75
+  gamma: 0.35
+  robot_radius: 0.25
+  safety_margin: 0.20
+  slack_penalty: 10000.0
+  slack_linear_penalty: 10.0
+  v_weight: 1.0
+  omega_weight: 0.08
+  v_min: 0.0
+  v_max: 2.0
+  omega_min: -1.2
+  omega_max: 1.2
+  emergency_stop_on_failure: true
+  active_tolerance: 0.0001
+
+obstacles:
+  - name: crossing_dynamic_a
+    enabled: true
+    randomize: true
+    x: 8.0
+    y: 2.0
+    velocity_x: 0.0
+    velocity_y: -0.20
+    radius: 0.35
+    safety_margin: 0.20
+    cbf_margin: 0.75
+
+  - name: crossing_dynamic_b
+    enabled: true
+    randomize: true
+    x: 8.0
+    y: 2.0
+    velocity_x: 0.0
+    velocity_y: -0.20
+    radius: 0.30
+    safety_margin: 0.20
+    cbf_margin: 0.70

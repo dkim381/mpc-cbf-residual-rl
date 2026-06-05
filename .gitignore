@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Local agent/context files
+CLAUDE.md
+
+# Generated experiment artifacts kept locally
+outputs/
+results/logs/**
+!results/logs/.gitkeep
+results/models/**
+!results/models/.gitkeep
+results/plots/**
+!results/plots/.gitkeep
+results/tables/**
+!results/tables/.gitkeep
+results/tensorboard/
+results/configs/
+results/posters/
+docs/poster/
+
+# Large third-party source/archive dumps
+third_party/
+
+# Heavy presentation media generated from results
+results/plots/pitch/*.gif
+results/plots/poster/latex_equations*/
+results/plots/poster/poster_eq_*.png
+
+# Presentation/poster build helper scripts kept local
+analysis/create_poster*.py
+analysis/update_poster*.py
+analysis/make_poster_assets.py
+analysis/make_pitch_mujoco_gif.py
+analysis/plot_pitch_result.py
